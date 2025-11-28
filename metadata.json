@@ -1,0 +1,5 @@
+{
+  "name": "AutoDoctor AI",
+  "description": "Un assistant de diagnostic automobile intelligent qui aide à identifier les problèmes de voiture, propose des guides de réparation et estime les coûts.",
+  "requestFramePermissions": []
+}
